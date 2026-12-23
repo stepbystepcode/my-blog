@@ -4,10 +4,6 @@ date: 2024-03-21 16:13:32
 description: Gene Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.
 ---
 
-<p style="text-align:center;margin:0 0 1.5rem;">
-  <img src="/images/about-portrait.webp" alt="Gene Li" style="width:min(280px,72%);height:auto;border-radius:16px;display:inline-block;">
-</p>
-
 # About Gene Li
 
 Hi, I'm Gene Li, an AI & Full-Stack Engineer. I build systems that stay fast, understandable, and useful in production: AI agents, LLM inference paths, full-stack applications, and the developer tools around them.
