@@ -2,6 +2,11 @@
 title: Claude Code：架构、治理与工程实践
 date: 2026-03-22 12:47:08
 tags:
+  - Claude Code
+  - AI Agent
+  - 工程实践
+categories:
+  - AI
 ---
 今天这篇文章源于最近半年深度使用 Claude Code、两个账号每月 40 刀氪金换来的一些踩坑经验，希望能给大伙一些输入。
 

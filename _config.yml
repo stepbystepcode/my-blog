@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: en
+title: Jing Li's Blog
+subtitle: AI & Full-Stack Engineer
+description: Jing Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.
+keywords: Jing Li, AI Agents, LLM inference, systems architecture, developer tools, Claude Code, full-stack engineering
+author: Jing Li
+language: zh-CN
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://www.stepbystep.ltd
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -83,7 +83,7 @@ meta_generator: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: 'mtime'
+updated_option: 'date'
 
 # Pagination
 ## Set per_page to 0 to disable pagination
@@ -100,6 +100,23 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: redefine
+
+# Sitemap
+sitemap:
+  path: sitemap.xml
+
+# Feed
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit: 140
+  content_limit_delim: ' '
+  order_by: -date
+  icon: /images/favicon.svg
+  autodiscovery: true
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
