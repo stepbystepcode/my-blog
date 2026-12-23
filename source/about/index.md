@@ -2,9 +2,9 @@
 title: about
 date: 2024-03-21 16:13:32
 ---
-# 👨‍💻 About Jing Li
+# 👨‍💻 About Gene Li
 
-Hi, I'm Jing Li.
+Hi, I'm Gene Li.
 A Computer Science graduate from Shanxi University, and an AI & Full-Stack Engineer seeking the optimal solution in code logic, macro-systems, and a minimalist lifestyle. I am currently working at **TAL Education Group**
 
 I've always believed that whether you are building high-concurrency web applications or trying to make sense of complex social and financial systems, the most elegant solutions are always rooted in a profound understanding of the underlying logic.
