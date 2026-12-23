@@ -1,15 +1,15 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="<%= page.keywords || config.keywords || 'Jing Li, AI Agents, LLM inference, systems architecture, developer tools' %>">
+    <meta name="keywords" content="<%= page.keywords || config.keywords || 'Gene Li, AI Agents, LLM inference, systems architecture, developer tools' %>">
     <%
       const openGraphConfig = theme.global?.open_graph;
       const openGraphEnabled = openGraphConfig === true || openGraphConfig?.enable === true;
     %>
     <% if (!openGraphEnabled) { %>
-        <meta name="description" content="<%= page.description || config.description || 'Jing Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.' %>">
+        <meta name="description" content="<%= page.description || config.description || 'Gene Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.' %>">
     <% }%>
-    <meta name="author" content="<%= theme.info.author || config.author || 'Jing Li' %>">
+    <meta name="author" content="<%= theme.info.author || config.author || 'Gene Li' %>">
     
     <!-- Completely eliminate flash of wrong theme -->
     <script>
@@ -103,7 +103,7 @@
         <% 
         let ogImage = page.og_image || openGraphConfig?.image;
         let ogDescription = page.og_description || openGraphConfig?.description || page.description || config.description;
-        let author = page.author || config.author || 'Jing Li';
+        let author = page.author || config.author || 'Gene Li';
         %>
         <%- open_graph({
             image: ogImage,
@@ -151,7 +151,7 @@
         <% if (title) { %>
             <%= title %> | <%= theme.info.title || config.title || 'Redefine Theme' %>
         <% } else { %>
-            <%= theme.info.title || config.title || "Jing Li's Blog" %> - <%= theme.info.subtitle || config.subtitle || 'AI & Full-Stack Engineer' %>
+            <%= theme.info.title || config.title || "Gene Li's Blog" %> - <%= theme.info.subtitle || config.subtitle || 'AI & Full-Stack Engineer' %>
         <% } %>
     </title>
 

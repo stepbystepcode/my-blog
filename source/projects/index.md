@@ -3,7 +3,7 @@ title: Projects
 date: 2024-03-21 16:12:25
 ---
 
-Selected work from Jing Li, covering collaborative systems, developer tools, AI Agent infrastructure, and C++ learning notes.
+Selected work from Gene Li, covering collaborative systems, developer tools, AI Agent infrastructure, and C++ learning notes.
 
 ## Flypen
 
