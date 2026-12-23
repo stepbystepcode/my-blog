@@ -16,11 +16,11 @@ categories:
 
 我觉得最直接的理解方式，是把 Claude Code 拆成六层来看：
 
-![Image 1](2026/03/22/claude-code-engineering-practices/image1.jpg)
+![Image 1](2026/03/22/claude-code-engineering-practices/image1.webp)
 
 只强化其中一层，系统就会失衡，CLAUDE.md 写太长，上下文先污染自己了；工具堆太多了，选择就搞不清楚了；subagents 开得到处都是，状态就漂移了；验证这步跳过了，出了问题根本不知道是哪里挂的。
 
-![Image 2](2026/03/22/claude-code-engineering-practices/image2.png)
+![Image 2](2026/03/22/claude-code-engineering-practices/image2.webp)
 
 Claude Code 的核心不是"回答"，而是一个反复循环的代理过程：
 
@@ -34,17 +34,17 @@ Claude Code 的核心不是"回答"，而是一个反复循环的代理过程：
 
 用了一段时间才意识到，卡住的地方几乎从来不是模型不够聪明，更多时候是给了它错误的上下文，或者写出来了但根本没法判断对不对，也没法撤回。
 
-![Image 3](2026/03/22/claude-code-engineering-practices/image3.jpg)
+![Image 3](2026/03/22/claude-code-engineering-practices/image3.webp)
 
 对着这几个面看，很多问题就好排查了。结果不稳定，查上下文加载顺序，不是模型的事；自动化失控，看控制层有没有设计，不是 agent 太主动；长会话质量下降，中间产物把上下文污染了，换个新会话比反复调 prompt 有用得多。
 
-![Image 4](2026/03/22/claude-code-engineering-practices/image4.jpg)
+![Image 4](2026/03/22/claude-code-engineering-practices/image4.webp)
 
 简单记：给 Claude 新动作能力用 Tool/MCP，给它一套工作方法用 Skill，需要隔离执行环境用 Subagent，要强制约束和审计用 Hook，跨项目分发用 Plugin。
 
 很多人把上下文当"容量问题"，但卡住的地方通常不是不够长，而是太吵了，有用的信息被大量无关内容淹没了。
 
-![Image 5](2026/03/22/claude-code-engineering-practices/image5.png)
+![Image 5](2026/03/22/claude-code-engineering-practices/image5.webp)
 
 Claude Code 的 200K 上下文并非全部可用：
 
@@ -66,7 +66,7 @@ Claude Code 的 200K 上下文并非全部可用：
     └── 工具调用结果
 ```
 
-![Image 6](2026/03/22/claude-code-engineering-practices/image6.jpg)
+![Image 6](2026/03/22/claude-code-engineering-practices/image6.webp)
 
 一个典型 MCP Server（如 GitHub）包含 20-30 个工具定义，每个约 200 tokens，合计 4,000-6,000 tokens。接 5 个 Server，光这部分固定开销就到了 25,000 tokens（12.5%）。我第一次算出这个数字的时候，真没想到有这么多，在要读大量代码的场景，这 12.5% 真的很关键。
 
@@ -88,7 +88,7 @@ Claude Code 的 200K 上下文并非全部可用：
 
 *   长会话主动用 /context 观察消耗，不要等系统自动压缩后再补救
 
-![Image 7](2026/03/22/claude-code-engineering-practices/image7.jpg)
+![Image 7](2026/03/22/claude-code-engineering-practices/image7.webp)
 
 *   任务切换优先 /clear，同一任务进入新阶段用 /compact
 
@@ -116,7 +116,7 @@ Claude 真正需要知道的就是「过了还是挂了，挂在哪里」，其�
 
 默认压缩算法按"可重新读取"判断，早期的 Tool Output 和文件内容会被优先删掉，顺带把 架构决策和约束理由 也一起扔了。两小时后再改，可能根本不记得两小时前定了什么，莫名其妙的 Bug 就是这么来的。
 
-![Image 8](2026/03/22/claude-code-engineering-practices/image8.png)
+![Image 8](2026/03/22/claude-code-engineering-practices/image8.webp)
 
 解决方案就是在 CLAUDE.md 里写明：
 
@@ -140,7 +140,7 @@ When compressing, preserve in priority order:
 
 写完后快速扫一眼，有缺漏直接让它补，然后开新会话，把 HANDOFF.md 的路径发过去就行。
 
-![Image 9](2026/03/22/claude-code-engineering-practices/image9.jpg)
+![Image 9](2026/03/22/claude-code-engineering-practices/image9.webp)
 
 Plan Mode 的核心是把探索和执行拆开，探索阶段不动文件，确认方案后再执行：
 
@@ -150,7 +150,7 @@ Plan Mode 的核心是把探索和执行拆开，探索阶段不动文件，确�
 
 *   执行成本在计划确认之后才发生
 
-![Image 10](2026/03/22/claude-code-engineering-practices/image10.jpg)
+![Image 10](2026/03/22/claude-code-engineering-practices/image10.webp)
 
 对于复杂重构、迁移、跨模块改动，这样做比"急着出代码"有用多了，在错误假设上越跑越偏的情况会少很多。按两下 Shift+Tab 进入 Plan Mode，进阶玩法是开一个 Claude 写计划，再开一个 Codex 以"高级工程师"身份审这个计划，让 AI 审 AI，效果很好。
 
@@ -293,7 +293,7 @@ description: Use for PR reviews with focus on correctness.
 
 我后面越用越觉得，给 Claude 的工具和给人写的 API 不是一回事。给人用的 API 往往会追求功能齐全，但给 agent 用，重点不是功能堆得多完整，而是让它更容易用对。
 
-![Image 11](2026/03/22/claude-code-engineering-practices/image11.jpg)
+![Image 11](2026/03/22/claude-code-engineering-practices/image11.webp)
 
 几个实用设计原则
 
@@ -305,7 +305,7 @@ description: Use for PR reviews with focus on correctness.
 
 *   能合并成高层任务工具时，不要暴露过多底层碎片工具，避免 list_all_* 让模型自行筛选
 
-![Image 12](2026/03/22/claude-code-engineering-practices/image12.jpg)
+![Image 12](2026/03/22/claude-code-engineering-practices/image12.webp)
 
 我看到 Claude Code 团队内部工具的这段演进时，感觉还挺有意思。像这种需要在任务中途停下来问用户的场景，他们前后试了三种做法：
 
@@ -317,7 +317,7 @@ description: Use for PR reviews with focus on correctness.
 
 下面这张图刚好能解释，为什么第三版明显更稳：
 
-![Image 13](2026/03/22/claude-code-engineering-practices/image13.jpg)
+![Image 13](2026/03/22/claude-code-engineering-practices/image13.webp)
 
 左边（markdown 自由输出）太松，模型格式随意、外层解析脆弱；右边（ExitPlanTool 参数）太死，等到退出计划阶段提问已经太晚；AskUserQuestion 独立工具落在中间，结构化且随时可调用，是这三者里最稳定的设计。
 
@@ -325,7 +325,7 @@ description: Use for PR reviews with focus on correctness.
 
 Todo 工具的演进
 
-![Image 14](2026/03/22/claude-code-engineering-practices/image14.jpg)
+![Image 14](2026/03/22/claude-code-engineering-practices/image14.webp)
 
 早期用 TodoWrite 工具 + 每 5 轮插入提醒让 Claude 记住任务。随着模型变强，这个工具反而成了限制，Todo 提醒让 Claude 认为必须严格遵循，无法灵活修改计划。挺有意思的教训：当初加这个工具是因为模型不够强，模型变强之后它反而变成了枷锁。值得过段时间回来检查一下，当初加的限制还成不成立。
 
@@ -347,7 +347,7 @@ Hooks 很容易被当成"自动运行的脚本"，但我自己用下来，觉得
 
 当前支持的 Hook 点
 
-![Image 15](2026/03/22/claude-code-engineering-practices/image15.jpg)
+![Image 15](2026/03/22/claude-code-engineering-practices/image15.webp)
 
 适合：阻断修改受保护文件、Edit 后自动格式化/lint/轻量校验、SessionStart 后注入动态上下文（Git 分支、环境变量）、任务完成后推送通知。
 
@@ -381,7 +381,7 @@ json
 }
 ```
 
-![Image 16](2026/03/22/claude-code-engineering-practices/image16.jpg)
+![Image 16](2026/03/22/claude-code-engineering-practices/image16.webp)
 
 在 100 次编辑的会话中，每次节省 30-60 秒，累积节省 1-2 小时，还挺可观的。注意限制输出长度（| head -30），避免 Hook 输出反而污染上下文。如果不想在每条命令后面手动加截断，可以看看第 3 节提到的 RTK，它把这件事系统化了。
 
@@ -419,7 +419,7 @@ Claude Code 内置了三个：Explore（只读扫库，默认跑 Haiku 省成本
 
 工程界有句话 "Cache Rules Everything Around Me"，对 agent 同样如此，Claude Code 的整个架构都是围绕 Prompt 缓存构建的，高命中率不光省钱，速率限制也会松很多，Anthropic 甚至会对命中率跑告警，太低直接宣布 SEV。
 
-![Image 17](2026/03/22/claude-code-engineering-practices/image17.jpg)
+![Image 17](2026/03/22/claude-code-engineering-practices/image17.webp)
 
 Prompt 缓存是按 前缀匹配 工作的，从请求开头到每个 cache_control 断点之前的内容都会被缓存。所以这里的顺序很重要：
 
@@ -447,7 +447,7 @@ Prompt 缓存是模型唯一的。假如你已经和 Opus 对话了 100K tokens�
 
 Compaction 的实际实现
 
-![Image 18](2026/03/22/claude-code-engineering-practices/image18.jpg)
+![Image 18](2026/03/22/claude-code-engineering-practices/image18.webp)
 
 上图是 Compaction（上下文压缩）的执行流程：左边是上下文快满时的状态，中间是 Claude Code 开一个 fork 调用，把完整对话历史喂给模型，加一句"Summarize this conversation"，这一步命中缓存所以只需 1/10 的价格，右边是压缩完之后，原来几十轮对话被替换成一段 ~20k tokens 的摘要，System + Tools 还在，再挂上之前用到的文件引用，腾出空间继续新的轮次。
 
@@ -503,7 +503,7 @@ bash
 /memory    # 确认哪些 CLAUDE.md 真的被加载了
 ```
 
-![Image 19](2026/03/22/claude-code-engineering-practices/image19.jpg)
+![Image 19](2026/03/22/claude-code-engineering-practices/image19.webp)
 
 bash
 
@@ -544,7 +544,7 @@ CLAUDE.md 在我看来更像是你和 Claude 之间的协作契约，不是团�
 
 我自己的建议其实很简单，一开始甚至可以什么都不写。先用起来，等你发现自己老是在重复同一件事，再把它补进去。加法也不复杂，输入 # 可以把当前对话里的内容直接追加进 CLAUDE.md，或者直接告诉 Claude「把这条加到项目的 CLAUDE.md 里」，它会知道该改哪个文件。
 
-![Image 20](2026/03/22/claude-code-engineering-practices/image20.jpg)
+![Image 20](2026/03/22/claude-code-engineering-practices/image20.webp)
 
 *   怎么 build、怎么 test、怎么跑（最核心）
 
@@ -703,7 +703,7 @@ Project/
 
 全局约束（CLAUDE.md）、路径约束（rules）、工作流（skills）和架构细节各归各位，Claude Code 跑起来会稳很多。假如你同时维护多个项目，可以把稳定的个人基线放在 ~/.claude/，各项目的差异放在项目级 .claude/，通过同步脚本分发，不同项目之间就不会互相污染了。
 
-![Image 21](2026/03/22/claude-code-engineering-practices/image21.jpg)
+![Image 21](2026/03/22/claude-code-engineering-practices/image21.webp)
 
 基于文章里的六层框架，我把这套检查整理成了一个开源 Skill 项目[tw93/claude-health](https://github.com/tw93/claude-health)
 
@@ -717,7 +717,7 @@ Project/
 
 用 Claude Code 大概会经历三个阶段：
 
-![Image 22](2026/03/22/claude-code-engineering-practices/image22.jpg)
+![Image 22](2026/03/22/claude-code-engineering-practices/image22.webp)
 
 到了第三阶段，关注点会悄悄变掉，从「这个功能怎么用」变成「怎么让 agent 在约束下自己跑起来」，两件事感觉差很多。
 

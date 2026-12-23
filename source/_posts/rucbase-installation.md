@@ -14,7 +14,7 @@ categories:
 
 ## 环境说明
 
-![env](env.png)
+![env](env.webp)
 
 ## 安装QEMU
 

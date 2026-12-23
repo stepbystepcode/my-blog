@@ -11,7 +11,7 @@ categories:
 
 > 导读 本文作者 Thariq Shihipar是 Anthropic 的 Claude Code 团队工程师，也是 Skills 功能的核心推动者之一。在加入 Anthropic 之前，他在 MIT Media Lab 读研期间联合创建了开源学术发布平台 PubPub，后来参加了 Y Combinator（W20 批次）。他在 X 上经常分享 Claude Code 的一手使用经验和新功能动态。 这篇文章的价值在于：它是来自 Anthropic 内部团队的实战总结。Anthropic 内部活跃使用的 Skills 已经有几百个，文中的分类体系和编写技巧都是从这些真实的内部实践中提炼出来的。如果你已经在用 Claude Code 但还没认真做过 Skills，这篇文章能帮你建立一个系统化的思路：做什么类型的 Skills、怎么写、怎么在团队里推广。
 
-![Image 1: Article cover image](2026/03/22/using-skills-in-claude-code/image1.jpg)
+![Image 1: Article cover image](2026/03/22/using-skills-in-claude-code/image1.webp)
 
 Lessons from Building Claude Code: How We Use Skills
 
@@ -33,7 +33,7 @@ Skills 已经成为 Claude Code 中使用最广泛的扩展点（extension point
 
 在梳理了我们所有的 Skills 之后，我们注意到它们大致可以归为几个反复出现的类别。最好的 Skills 清晰地落在某一个类别里；让人困惑的 Skills 往往横跨了好几个。这不是一份终极清单，但如果你想检查团队里是否还缺了什么类型的 Skills，这是一个很好的思路。
 
-![Image 2](2026/03/22/using-skills-in-claude-code/image2.jpg)
+![Image 2](2026/03/22/using-skills-in-claude-code/image2.webp)
 
 帮助你正确使用某个库、命令行工具或 SDK 的 Skills。它们既可以针对内部库，也可以针对 Claude Code 偶尔会犯错的常用库。这类 Skills 通常会包含一个参考代码片段的文件夹，以及一份 Claude 在写代码时需要避免的踩坑点（gotchas）列表。
 
@@ -127,7 +127,7 @@ Skills 已经成为 Claude Code 中使用最广泛的扩展点（extension point
 
 *   cost-investigation — “我们的存储/出口带宽费用为什么突然涨了”，附带具体的存储桶和查询模式
 
-![Image 3](2026/03/22/using-skills-in-claude-code/image3.jpg)
+![Image 3](2026/03/22/using-skills-in-claude-code/image3.webp)
 
 确定了要做什么 Skill 之后，怎么写呢？以下是我们总结的一些最佳实践和技巧。
 
@@ -139,11 +139,11 @@ Claude Code 对你的代码库已经非常了解，Claude 本身对编程也很�
 
 [frontend design 这个 Skill](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md)就是一个很好的例子——它是 Anthropic 的一位工程师通过与用户反复迭代、改进 Claude 的设计品味而构建的，专门避免那些典型的套路，比如 Inter 字体和紫色渐变。
 
-![Image 4](2026/03/22/using-skills-in-claude-code/image4.jpg)
+![Image 4](2026/03/22/using-skills-in-claude-code/image4.webp)
 
 任何 Skill 中信息量最大的部分就是踩坑点章节。这些章节应该根据 Claude 在使用你的 Skill 时遇到的常见失败点逐步积累起来。理想情况下，你会持续更新 Skill 来记录这些踩坑点。
 
-![Image 5](2026/03/22/using-skills-in-claude-code/image5.jpg)
+![Image 5](2026/03/22/using-skills-in-claude-code/image5.webp)
 
 就像前面说的，Skill 是一个文件夹，不只是一个 markdown 文件。你应该把整个文件系统当作上下文工程（Context Engineering）和渐进式披露（progressive disclosure）的工具。告诉 Claude 你的 Skill 里有哪些文件，它会在合适的时候去读取它们。【注：上下文工程（Context Engineering）是 2025 年由 Andrej Karpathy 等人提出并广泛传播的概念，指的是精心设计和管理输入给大语言模型的上下文信息，以最大化模型的输出质量。渐进式披露（progressive disclosure）借用了 UI 设计中的概念，意思是不一次性把所有信息塞给模型，而是让它在需要时再去读取，从而节省上下文窗口空间。】
 
@@ -155,9 +155,9 @@ Claude Code 对你的代码库已经非常了解，Claude 本身对编程也很�
 
 Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强，你需要注意不要把指令写得太具体。给 Claude 它需要的信息，但留给它适应具体情况的灵活性。例如：
 
-![Image 6](2026/03/22/using-skills-in-claude-code/image6.jpg)
+![Image 6](2026/03/22/using-skills-in-claude-code/image6.webp)
 
-![Image 7](2026/03/22/using-skills-in-claude-code/image7.jpg)
+![Image 7](2026/03/22/using-skills-in-claude-code/image7.webp)
 
 有些 Skills 可能需要用户提供上下文来完成初始设置。例如，如果你做了一个把站会内容发到 Slack 的 Skill，你可能希望 Claude 先问用户要发到哪个 Slack 频道。
 
@@ -167,9 +167,9 @@ Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强�
 
 当 Claude Code 启动一个会话时，它会构建一份所有可用 Skills 及其描述的清单。Claude 通过扫描这份清单来判断“这个请求有没有对应的 Skill？”所以 description 字段不是摘要——它描述的是何时该触发这个 Skill。【注：这条建议经常被忽略。很多人写 description 时会写“这个 Skill 做什么”，但 Claude 需要的是“什么情况下该用这个 Skill”。好的 description 读起来更像 if-then 条件，而不是功能说明。】
 
-![Image 8](2026/03/22/using-skills-in-claude-code/image8.jpg)
+![Image 8](2026/03/22/using-skills-in-claude-code/image8.webp)
 
-![Image 9](2026/03/22/using-skills-in-claude-code/image9.jpg)
+![Image 9](2026/03/22/using-skills-in-claude-code/image9.webp)
 
 有些 Skills 可以通过在内部存储数据来实现某种形式的记忆。你可以用最简单的方式——一个只追加写入的文本日志文件或 JSON 文件，也可以用更复杂的方式——比如 SQLite 数据库。
 
@@ -181,11 +181,11 @@ Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强�
 
 例如，在你的数据科学 Skill 中，你可以放一组从事件源获取数据的函数库。为了让 Claude 做更复杂的分析，你可以提供一组辅助函数，像这样：
 
-![Image 10](2026/03/22/using-skills-in-claude-code/image10.jpg)
+![Image 10](2026/03/22/using-skills-in-claude-code/image10.webp)
 
 Claude 就可以即时生成脚本来组合这些功能，完成更高级的分析——比如回答“周二发生了什么？”这样的问题。
 
-![Image 11](2026/03/22/using-skills-in-claude-code/image11.jpg)
+![Image 11](2026/03/22/using-skills-in-claude-code/image11.webp)
 
 Skills 可以包含只在该 Skill 被调用时才激活的钩子（On Demand Hooks），并且在整个会话期间保持生效。这适合那些比较主观、你不想一直运行但有时候极其有用的钩子。
 

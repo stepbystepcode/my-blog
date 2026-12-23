@@ -87,4 +87,4 @@ sudo xcodebuild -license
 curl -s "https://get.sdkman.io" | bash
 sdk install java 21.0.9-amzn
 ```
-![final](final.jpeg)
+![final](final.webp)
