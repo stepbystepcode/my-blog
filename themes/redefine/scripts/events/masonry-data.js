@@ -28,6 +28,7 @@ hexo.extend.generator.register("masonry-data", function () {
             return null;
           }
 
+          const thumbnail = entry.thumbnail || entry.thumb || "";
           const width = toPositiveInt(entry.width ?? entry.w);
           const height = toPositiveInt(entry.height ?? entry.h);
           const item = {
@@ -36,6 +37,10 @@ hexo.extend.generator.register("masonry-data", function () {
             description: entry.description || "",
             exif: entry.exif === true,
           };
+
+          if (thumbnail) {
+            item.thumbnail = thumbnail;
+          }
 
           if (width && height) {
             item.width = width;

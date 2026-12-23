@@ -54,6 +54,7 @@ const createTyped = (id, strings, options) => {
     backDelay: options.backDelay,
     loop: options.loop,
     startDelay: options.startDelay,
+    contentType: null,
   });
 
   instances.set(id, instance);

@@ -7,8 +7,37 @@ const setScrollToMain = () => {
   };
 };
 
+const syncHomeBannerImage = () => {
+  const img = document.querySelector(".home-banner-img");
+  if (!img) {
+    return;
+  }
+
+  const dark = document.documentElement.classList.contains("dark");
+  const nextSrc = dark
+    ? img.getAttribute("data-banner-dark")
+    : img.getAttribute("data-banner-light");
+
+  if (nextSrc && img.getAttribute("src") !== nextSrc) {
+    img.setAttribute("src", nextSrc);
+  }
+};
+
 export default function initHomeBanner({ signal } = {}) {
   setScrollToMain();
+  syncHomeBannerImage();
+
+  const themeObserver = new MutationObserver(syncHomeBannerImage);
+  themeObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class"],
+  });
+
+  if (signal) {
+    signal.addEventListener("abort", () => {
+      themeObserver.disconnect();
+    });
+  }
 
   const qrToggleItems = document.querySelectorAll(".qr-toggle-item");
   if (!qrToggleItems.length) {

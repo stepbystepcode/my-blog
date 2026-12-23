@@ -74,9 +74,10 @@
         })();
     </script>
     
-    <!-- preconnect -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <% if (theme.home_banner && theme.home_banner.enable && is_home() && !page.prev) { %>
+        <link rel="preload" as="image" href="<%- url_for(theme.home_banner.image.light) %>" media="(prefers-color-scheme: light)">
+        <link rel="preload" as="image" href="<%- url_for(theme.home_banner.image.dark) %>" media="(prefers-color-scheme: dark)">
+    <% } %>
 
     <% if (theme.cdn.enable) { %>
         <% const provider = theme.cdn.provider; %>

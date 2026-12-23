@@ -158,7 +158,8 @@ export default function initMasonry({ signal } = {}) {
     img.decoding = "async";
     img.loading = "lazy";
     img.setAttribute("lazyload", "");
-    img.setAttribute("data-src", item.image);
+    img.setAttribute("data-src", item.thumbnail || item.image);
+    img.setAttribute("data-full-src", item.image);
     img.src = getBlankPlaceholderSrc();
 
     img.dataset.exif = item?.exif ? "true" : "false";

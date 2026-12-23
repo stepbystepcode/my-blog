@@ -184,8 +184,6 @@ home_banner:
     qrs:
       - icon: weixin
         qr:
-      - icon: /images/custom-icon.svg
-        qr:
 # HOME BANNER <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 

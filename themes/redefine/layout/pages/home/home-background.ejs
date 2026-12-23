@@ -27,7 +27,15 @@
 </style>
 
 <div class="home-banner-background transition-fade fixed top-0 left-0 w-screen h-screen scale-125 sm:scale-110 box-border will-change-transform bg-cover">
-    <img src="<%- url_for(theme.home_banner.image.light) %>" alt="home-banner-background" class="w-full h-full object-cover dark:hidden">
-    <img src="<%- url_for(theme.home_banner.image.dark) %>" alt="home-banner-background" class="w-full h-full object-cover hidden dark:block">
+    <img alt="" class="home-banner-img w-full h-full object-cover" data-banner-light="<%- url_for(theme.home_banner.image.light) %>" data-banner-dark="<%- url_for(theme.home_banner.image.dark) %>" decoding="async">
+    <div class="home-banner-scrim" aria-hidden="true"></div>
 </div>
+<script>
+    (function () {
+        var img = document.querySelector(".home-banner-img");
+        if (!img) return;
+        var dark = document.documentElement.classList.contains("dark");
+        img.src = dark ? img.getAttribute("data-banner-dark") : img.getAttribute("data-banner-light");
+    })();
+</script>
 
