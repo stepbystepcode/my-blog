@@ -1,79 +1,95 @@
 - image: /images/masonry/01_a800_holding.jpg
-  width: 2560
-  height: 1920
+  thumbnail: /images/masonry/thumbs/01_a800_holding.webp
+  width: 1920
+  height: 1440
   title: Holding an NVIDIA A800 (2024-03-26)
 
 - image: /images/masonry/02_a800_in_hand.jpg
+  thumbnail: /images/masonry/thumbs/02_a800_in_hand.webp
   width: 1440
   height: 1920
   title: A800 in hand (2024-03-26)
 
 - image: /images/masonry/03_a800_gpu_server.jpg
+  thumbnail: /images/masonry/thumbs/03_a800_gpu_server.webp
   width: 1440
   height: 1920
   title: GPU server with A800s (2024-03-26)
 
 - image: /images/masonry/04_autumn_run_finish.jpg
-  width: 2160
-  height: 1440
+  thumbnail: /images/masonry/thumbs/04_autumn_run_finish.webp
+  width: 1920
+  height: 1280
   title: Autumn run finish (2026-10-28)
 
 - image: /images/masonry/05_beijing_lake_portrait.jpg
+  thumbnail: /images/masonry/thumbs/05_beijing_lake_portrait.webp
   width: 1440
   height: 1920
   title: Beijing lake (2026-05-03)
 
 - image: /images/masonry/06_sxu_graduation.jpg
-  width: 1440
-  height: 2160
+  thumbnail: /images/masonry/thumbs/06_sxu_graduation.webp
+  width: 1280
+  height: 1920
   title: Shanxi University graduation (2026-05-09)
 
 - image: /images/masonry/07_hk_mongkok_bridge.jpg
+  thumbnail: /images/masonry/thumbs/07_hk_mongkok_bridge.webp
   width: 1440
   height: 1920
   title: Mong Kok, Hong Kong (2026-09-25)
 
 - image: /images/masonry/08_beijing_birdsnest_night.jpg
+  thumbnail: /images/masonry/thumbs/08_beijing_birdsnest_night.webp
   width: 1920
   height: 1440
   title: Bird's Nest at night, Beijing (2026-06-05)
 
 - image: /images/masonry/09_hpc_lab_team.jpg
+  thumbnail: /images/masonry/thumbs/09_hpc_lab_team.webp
   width: 1920
   height: 1440
   title: HPC lab (2024-11-27)
 
 - image: /images/masonry/10_hk_victoria_harbour_night.jpg
+  thumbnail: /images/masonry/thumbs/10_hk_victoria_harbour_night.webp
   width: 1920
   height: 1440
   title: Victoria Harbour at night, Hong Kong (2026-09-25)
 
 - image: /images/masonry/11_beijing_cctv_cbd.jpg
+  thumbnail: /images/masonry/thumbs/11_beijing_cctv_cbd.webp
   width: 1920
   height: 1440
   title: CCTV tower and CBD, Beijing (2026-11-22)
 
 - image: /images/masonry/12_great_wall_ridges.jpg
+  thumbnail: /images/masonry/thumbs/12_great_wall_ridges.webp
   width: 1920
   height: 1440
   title: Great Wall ridges (2026-02-06)
 
 - image: /images/masonry/13_wuhan_night_skyline.jpg
+  thumbnail: /images/masonry/thumbs/13_wuhan_night_skyline.webp
   width: 1920
   height: 1440
   title: Wuhan night skyline (2024-09-26)
 
 - image: /images/masonry/14_frozen_lake_mountains.jpg
+  thumbnail: /images/masonry/thumbs/14_frozen_lake_mountains.webp
   width: 1920
   height: 1440
   title: Frozen lake and mountains (2026-02-06)
 
 - image: /images/masonry/15_gubei_sunset_town.jpg
+  thumbnail: /images/masonry/thumbs/15_gubei_sunset_town.webp
   width: 1920
   height: 1440
   title: Gubei Water Town at sunset (2026-02-05)
 
 - image: /images/masonry/16_aerial_night_city.jpg
+  thumbnail: /images/masonry/thumbs/16_aerial_night_city.webp
   width: 1440
   height: 1920
   title: Aerial night city, Hong Kong (2026-09-27)

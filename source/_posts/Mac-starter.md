@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: post
 title: Mac-starter
 date: 2024-09-20 21:17:55
 tags:

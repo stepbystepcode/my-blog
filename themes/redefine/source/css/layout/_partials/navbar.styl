@@ -23,6 +23,30 @@ $logo-image-box-width = 34px
     0
   )
 
+  // Homepage sits over a photo banner, so keep the bar dark enough for light text.
+  body:has(.home-banner-container) &
+    background linear-gradient(120deg, rgba(28, 22, 20, 0.78) 0%, rgba(16, 28, 48, 0.82) 100%)
+
+    .navbar-content .logo-title,
+    .navbar-content .logo-title h1,
+    .right .desktop .navbar-list .navbar-item,
+    .right .desktop .navbar-list .navbar-item a,
+    .right .desktop .navbar-list .navbar-item a i,
+    .right .desktop .navbar-list .navbar-item.search i,
+    .right .mobile .icon-item,
+    .right .mobile .icon-item i
+      color #fff
+      text-shadow 0 1px 2px rgba(0, 0, 0, 0.45)
+
+    .right .mobile .navbar-bar .navbar-bar-middle,
+    .right .mobile .navbar-bar .navbar-bar-middle::before,
+    .right .mobile .navbar-bar .navbar-bar-middle::after
+      background #fff
+
+    .right .desktop .navbar-list .sub-menu li a
+      color var(--default-text-color)
+      text-shadow none
+
   .navbar-content
     position relative
     height 100%

@@ -101,6 +101,13 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: redefine
 
+# Local search index for the Redefine navbar search
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
 # Sitemap
 sitemap:
   path: sitemap.xml

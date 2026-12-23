@@ -29,7 +29,7 @@ defaults:
   # Site logo
   logo: 
   # Site avatar
-  avatar: https://github.com/stepbystepcode.png
+  avatar: /images/avatar.webp
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -88,7 +88,7 @@ global:
   single_page: true
   # Whether to enable Preloader.
   preloader:
-    enable: true
+    enable: false
     custom_message: # Custom message. If empty, the site title will be displayed
   # Side tools settings
   side_tools:
@@ -131,8 +131,8 @@ home_banner:
   style: fixed # static or fixed
   # Home banner image
   image: 
-    light: /images/background-light.jpg # light mode
-    dark: /images/background-dark.jpg # dark mode
+    light: /images/background-light.webp # light mode
+    dark: /images/background-dark.webp # dark mode
   # Home banner title
   title: Gene Li's Blog
   # Home banner subtitle
@@ -146,12 +146,12 @@ home_banner:
     backing_speed: 80 # Backing speed (ms)
     starting_delay: 500 # Start delay (ms)
     backing_delay: 1500 # Backing delay (ms)
-    loop: true # Whether to loop
+    loop: false # Whether to loop
     smart_backspace: true # Whether to smart backspace
   # Color of home banner text
   text_color: 
-    light: "#fff" # light mode
-    dark: "#d1d1b6" # dark mode
+    light: "#ffffff" # light mode
+    dark: "#ffffff" # dark mode
   # Specific style of the text
   text_style: 
     # Title font size
@@ -182,10 +182,9 @@ home_banner:
         url: stepbystepcode@hotmail.com
       # ...... # you can add more
     # Social links with QRcode drawers
-    qrs:
-      - icon: weixin
-        qr: https://img.gejiba.com/images/52dd5e880d8f941577f3f09a594dab1d.webp
-      # ...... # you can add more
+    # WeChat QR host img.gejiba.com is currently unreachable, so the QR is omitted
+    # until a local image is added under source/images/.
+    qrs: []
 # HOME BANNER <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -198,7 +197,7 @@ navbar:
   color:
     left: "#f78736" #left side 
     right: "#367df7"  #right side
-    transparency: 35 #percent (10-99)
+    transparency: 72 #percent (10-99)
   # Navbar width (usually no need to modify)
   width:
     home: 1200px #home page
@@ -214,12 +213,9 @@ navbar:
     Projects: 
       path: /projects 
       icon: fa-regular fa-project-diagram # can be empty
-    # Gallery:
-    #   path: /masonry
-    #   icon: fa-regular fa-images # can be empty
-    # Status:
-    #   path: https://status.ohevan.com/
-    #   icon: fa-regular fa-chart-bar
+    Gallery:
+      path: /masonry
+      icon: fa-regular fa-images # can be empty
     About: 
       icon: fa-regular fa-user
       submenus:
@@ -239,7 +235,7 @@ navbar:
     # Whether to enable
     enable: true
     # Preload search data when the page loads
-    preload: true
+    preload: false
 # NAVIGATION BAR <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -257,6 +253,9 @@ home:
       Tags: 
         path: /tags 
         icon: fa-regular fa-tags # can be empty
+      Gallery:
+        path: /masonry
+        icon: fa-regular fa-images # can be empty
       Projects: 
         path: /projects 
         icon: fa-regular fa-project-diagram # can be empty
@@ -343,7 +342,7 @@ articles:
     # Whether to enable article recommendation
     enable: false
     # Article recommendation title
-    title: 推荐阅读
+    title: Recommended
     # Max number of articles to display
     limit: 3
     # Max number of articles to display mobile

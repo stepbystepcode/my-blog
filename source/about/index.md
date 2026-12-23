@@ -1,5 +1,5 @@
 ---
-title: about
+title: About
 date: 2024-03-21 16:13:32
 ---
 # 👨‍💻 About Gene Li

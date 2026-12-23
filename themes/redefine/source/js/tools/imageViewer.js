@@ -167,7 +167,7 @@ const resolveExifImageUrl = (img) => {
     return null;
   }
 
-  const dataSrc = img.getAttribute("data-src");
+  const dataSrc = img.getAttribute("data-full-src") || img.getAttribute("data-src");
   const src = dataSrc || img.currentSrc || img.src;
   if (!src) {
     return null;
@@ -636,11 +636,11 @@ const updateViewerImage = (index) => {
 
   viewerState.currentImgIndex = index;
 
-  let newSrc = currentImg.src;
+  let newSrc = currentImg.getAttribute("data-full-src") || currentImg.src;
   if (currentImg.hasAttribute("lazyload")) {
-    newSrc = currentImg.getAttribute("data-src") || newSrc;
-    if (newSrc) {
-      currentImg.src = newSrc;
+    const gridSrc = currentImg.getAttribute("data-src") || newSrc;
+    if (gridSrc) {
+      currentImg.src = gridSrc;
     }
     currentImg.removeAttribute("lazyload");
   }
