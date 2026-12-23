@@ -1,41 +1,40 @@
 ---
 title: About
 date: 2024-03-21 16:13:32
----
-# 👨‍💻 About Gene Li
-
-Hi, I'm Gene Li.
-A Computer Science graduate from Shanxi University, and an AI & Full-Stack Engineer seeking the optimal solution in code logic, macro-systems, and a minimalist lifestyle. I am currently working at **TAL Education Group**
-
-I've always believed that whether you are building high-concurrency web applications or trying to make sense of complex social and financial systems, the most elegant solutions are always rooted in a profound understanding of the underlying logic.
-
+description: Gene Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.
 ---
 
-### `// 01. Tech Domain: Code, Compute & The Terminal`
+<p style="text-align:center;margin:0 0 1.5rem;">
+  <img src="/images/about-portrait.webp" alt="Gene Li" style="width:min(280px,72%);height:auto;border-radius:16px;display:inline-block;">
+</p>
 
-My daily work lives at the intersection of modern Web architecture and Artificial Intelligence. I am passionate about making technology run faster, lighter, and smarter.
+# About Gene Li
 
-* **Full-Stack Architecture**: A steadfast advocate for modern, highly optimized frontend ecosystems. I love building fast, dynamic web applications centered around **React, Vite, and the TanStack ecosystem**.
-* **AI Agents & LLM Inference**: Deeply focused on optimizing Large Language Model (LLM) inference. From researching Speculative Decoding to exploring the Model Context Protocol (MCP), my goal is to seamlessly integrate AI into real-world business scenarios.
-* **Linux & Terminal Purist**: My digital universe is powered by Linux and constructed with Zsh, Tmux, and Neovim. I am obsessed with solving problems entirely within the command line, fully enjoying the instant feedback of a pure keyboard-driven workflow.
-* **Hardcore Compute & HPC Roots**: Forged during my time in the SXU-HPC (High-Performance Computing) team—where we secured **3rd place at IndySCC 24**—my obsession with hardware performance runs deep. Today, my "private lab" is anchored by a custom-built workstation running **Fedora Server**, equipped with an RTX 3090 Ti. It routinely runs the Qwen 3.5 27B model locally to validate my wildest ideas.
+Hi, I'm Gene Li, an AI & Full-Stack Engineer. I build systems that stay fast, understandable, and useful in production: AI agents, LLM inference paths, full-stack applications, and the developer tools around them.
 
-### `// 02. Cognitive Domain: Multidimensional Systems & Mental Models`
+I studied Computer Science at Shanxi University and currently work at TAL Education Group. Most of my day-to-day work sits where software architecture meets applied AI. I care about the underlying mechanics, whether that is a high-concurrency service, a model-serving stack, or a command-line workflow that stays out of the way.
 
-If writing code is about building the rules of the digital world, I am equally obsessed with reverse-engineering the laws of the real world. I dedicate a massive amount of bandwidth to cross-disciplinary cognitive reconstruction:
+## Focus
 
-* **Radical Truth & Operating Systems**: My personal and professional "operating system" has been profoundly shaped by Ray Dalio's ***Principles***. I heavily rely on radical truth, transparency, and systematic decision-making to navigate both work and life.
-* **Finance & Market Game Theory**: I have a strong interest in stock trading, mutual funds, and macro-finance. I view financial markets as a massive, real-world algorithm heavily driven by game theory, and I try to understand the objective laws of economic cycles through investing and macro-analysis.
-* **Social Sciences & Philosophy**: Deeply immersed in history, politics, sociology, and psychology. I love finding the intersections between grand historical processes and micro-psychological mechanisms, constantly iterating on my mental models.
+- **AI Agents and LLM inference.** I work on agent architecture, tool use, and inference efficiency, including topics such as speculative decoding and the Model Context Protocol (MCP). The goal is to put models into real products without losing reliability.
+- **Full-stack architecture.** I build and maintain web applications with modern frontend and backend stacks, and I prefer systems that are easy to operate after launch.
+- **Systems and performance.** My interest in hardware and high-performance computing started with the SXU-HPC team, which placed 3rd at IndySCC 24. I still keep a local lab machine for experiments, including running large models such as Qwen locally.
+- **Developer tools and terminal workflows.** Linux, Zsh, Tmux, and Neovim are my default environment. I like tools that make engineering work faster without hiding what the machine is doing.
 
-### `// 03. Offline Life: Minimalism & White Space`
+## Selected projects
 
-When the screens turn off, my offline life defaults to absolute minimalism:
+These are public projects already listed on the [Projects](/projects/) page:
 
-* **Flow State BGM**: The neo-classical piano compositions of Virginio Aiello and Ludovico Einaudi are the absolute triggers for my deep-thinking and flow states.
-* **Minimalist Energy Consumption**: When it comes to fueling my body, I reject heavy, high-fat, meat-heavy diets. A simple, home-cooked plate of stir-fried cabbage and potatoes is more than enough to fully recharge my system.
+- **[Flypen](https://github.com/stepbystepcode/flypen)** — office collaboration app with real-time document editing, chat, notifications, and Markdown storage. Backend in C++ with Drogon and MariaDB; frontend in Vue 3 and Quasar.
+- **[synapse](https://github.com/stepbystepcode/synapse)** — AI Agent task-market dApp. A requester locks a reward, a worker submits a result, and the contract releases payment after approval. Built with Next.js, TypeScript, Solidity, and the Monad testnet. [Live demo](https://synapse-nextjs.vercel.app).
+- **[momo-pin](https://github.com/stepbystepcode/momo-pin)** — pins unfinished Maimemo vocabulary, with official definitions, to the corner of the screen. Runs on a daily schedule and can be triggered from Raycast.
+- **[cpp-primer-learning](https://github.com/stepbystepcode/cpp-primer-learning)** — solutions for *C++ Primer* (5th edition) exercises, written while learning C++ independently.
 
----
+I also write about Claude Code, Agent Skills, and AI Agent architecture on this blog.
 
-> **"Seeking extreme performance in technology, decoding system mechanics in reality, and embracing the white space in life."**
-> Whether you're interested in AI Agents and TanStack architectures, want to discuss the latest macro-financial cycles, or debate the mental models in Dalio's *Principles*—feel free to initiate a connection.
+## Contact
+
+- GitHub: [github.com/stepbystepcode](https://github.com/stepbystepcode)
+- Email: [stepbystepcode@hotmail.com](mailto:stepbystepcode@hotmail.com)
+
+If you want to talk about AI agents, inference systems, or developer tools, those are the best ways to reach me.

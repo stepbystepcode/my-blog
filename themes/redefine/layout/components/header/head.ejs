@@ -105,12 +105,16 @@
         let ogImage = page.og_image || openGraphConfig?.image;
         let ogDescription = page.og_description || openGraphConfig?.description || page.description || config.description;
         let author = page.author || config.author || 'Gene Li';
+        const siteBase = String(config.url || '').replace(/\/$/, '') + '/';
+        const canonicalPath = String(page.canonical_path || page.path || '').replace(/index\.html$/i, '');
+        const ogUrl = siteBase + canonicalPath.replace(/^\//, '');
         %>
         <%- open_graph({
+            url: ogUrl,
             image: ogImage,
             author: author,
             description: ogDescription,
-            twitter_card: 'summary',
+            twitter_card: 'summary_large_image',
             twitter_image: ogImage,
         }) %>
     <% } %>
@@ -126,10 +130,12 @@
         </script>
     <% } %>
     <!--- Icon Part-->
-    <link rel="icon" type="image/png" href="<%= url_for(theme.defaults.favicon) %>" sizes="192x192">
-    <link rel="apple-touch-icon" sizes="180x180" href="<%= url_for(theme.defaults.favicon) %>">
+    <link rel="icon" href="<%= url_for('/favicon.ico') %>" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="<%= url_for(theme.defaults.favicon) %>">
+    <link rel="icon" type="image/png" sizes="32x32" href="<%= url_for('/images/favicon-32.png') %>">
+    <link rel="icon" type="image/png" sizes="192x192" href="<%= url_for('/images/favicon-192.png') %>">
+    <link rel="apple-touch-icon" sizes="180x180" href="<%= url_for('/images/apple-touch-icon.png') %>">
     <meta name="theme-color" content="<%= theme.colors.primary %>">
-    <%- favicon_tag(theme.defaults.favicon) %>
     <!--- Page Info-->
     <%
     let title = page.title;
@@ -202,20 +208,5 @@
     <%- export_config() %>
     
     <!--- Fontawesome Part-->
-    <%- renderCSS('fontawesome/fontawesome.min.css') %>
-    <%- renderCSS('fontawesome/brands.min.css') %>
-    <%- renderCSS('fontawesome/solid.min.css') %>
-    <%- renderCSS('fontawesome/regular.min.css') %>
-    <% if (theme.fontawesome.thin == true) { %>
-        <%- renderCSS('fontawesome/thin.min.css') %>
-    <% } %>
-    <% if (theme.fontawesome.light == true) { %>
-        <%- renderCSS('fontawesome/light.min.css') %>
-    <% } %>
-    <% if (theme.fontawesome.duotone == true) { %>
-        <%- renderCSS('fontawesome/duotone.min.css') %>
-    <% } %>
-    <% if (theme.fontawesome.sharp_solid == true) { %>
-        <%- renderCSS('fontawesome/sharp-solid.min.css') %>
-    <% } %>
+    <%- renderCSS('fontawesome/site-icons.min.css') %>
 </head>

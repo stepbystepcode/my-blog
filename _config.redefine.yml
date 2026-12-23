@@ -99,7 +99,7 @@ global:
   # Whether to enable open graph
   open_graph:
     enable: true
-    image: /images/redefine-og.webp  # default og:image
+    image: /images/og-card.png  # custom Open Graph / Twitter share card
     description: Gene Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.
   # Google Analytics
   google_analytics:

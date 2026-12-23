@@ -27,7 +27,7 @@ git clone https://github.com/MiCode/Notes
 
 # 创建Android项目
 按图完成项目创建，并等待右下角项目创建进度完成。
-![create](create.png)
+![create](create.webp)
 
 ```bash
 cp -r ./Notes/src/net/micode/notes/* ./MiNote/app/src/main/java/net/micode/notes/
@@ -35,7 +35,7 @@ cp -r ./Notes/res/* ./MiNote/app/src/main/res/
 ```
 
 # 修改Manifest.xml
-![manifest](manifest.png)
+![manifest](manifest.webp)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -207,7 +207,7 @@ rm -rf lib
 ```
 
 # 添加依赖
-![gradle](gradle.png)
+![gradle](gradle.webp)
 ```gradle
     implementation(fileTree(mapOf(
         "dir" to "libs",
@@ -216,7 +216,7 @@ rm -rf lib
     )))
 ```
 # 修改过时函数showNotification
-![fun-replace](fun-replace.png)
+![fun-replace](fun-replace.webp)
 ```java
 private void showNotification(int tickerId, String content) {
         PendingIntent pendingIntent;
@@ -240,7 +240,7 @@ private void showNotification(int tickerId, String content) {
 ```
 
 # 转换switch为if-else (共4处)
-![switch-replace](switch-replace.png)
+![switch-replace](switch-replace.webp)
 
 # 修改重复引入依赖
 ```gradle
@@ -265,9 +265,9 @@ packaging {
     }
 ```
 # 创建虚拟机
-![avd](avd1.png)
-![avd](avd2.png)
-![avd](avd3.png)
+![avd](avd1.webp)
+![avd](avd2.webp)
+![avd](avd3.webp)
 
 # 运行成功
-![result](result.png)
+![result](result.webp)
