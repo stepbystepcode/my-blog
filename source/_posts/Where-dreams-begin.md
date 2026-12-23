@@ -2,6 +2,10 @@
 title: Where dreams begin
 date: 2024-05-01 11:03:26
 tags:
+  - CS50
+  - 学习
+categories:
+  - 学习
 ---
 我一直知道这个网站，csdiy.wiki，但是一直没有找时间深入学习。直到有一天，我突然觉得自己的知识储备太过薄弱，无法满足我对未来的渴望和挑战。于是，我决定认真对待这个网站，开始了深度学习之旅。
 ![website screenshot](image.png)

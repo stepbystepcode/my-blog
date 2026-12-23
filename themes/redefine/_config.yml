@@ -11,13 +11,13 @@
 # Docs: https://redefine-docs.ohevan.com/basic/info
 info:
   # Site title
-  title: Theme Redefine
+  title: Jing Li's Blog
   # Site subtitle
-  subtitle: Redefine Your Hexo Journey.
+  subtitle: AI & Full-Stack Engineer
   # Author name
-  author: The Redefine Team
+  author: Jing Li
   # Site URL
-  url: https://redefine.ohevan.com
+  url: https://www.stepbystep.ltd
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -100,7 +100,7 @@ global:
   open_graph:
     enable: true
     image: /images/redefine-og.webp  # default og:image
-    description: Hexo Theme Redefine, Redefine Your Hexo Journey.
+    description: Jing Li is an AI & Full-Stack Engineer focusing on AI Agents, LLM inference, systems architecture, and developer tools.
   # Google Analytics
   google_analytics:
     enable: false # Whether to enable Google Analytics
@@ -134,10 +134,10 @@ home_banner:
     light: /images/wallhaven-wqery6-light.webp # light mode
     dark: /images/wallhaven-wqery6-dark.webp # dark mode
   # Home banner title
-  title: Theme Redefine
+  title: Jing Li's Blog
   # Home banner subtitle
   subtitle:
-    text: [] # subtitle text, array
+    text: ['AI & Full-Stack Engineer'] # subtitle text, array
     hitokoto:  # 一言配置
       enable: false # Whether to enable hitokoto
       show_author: false # Whether to show author
@@ -177,15 +177,9 @@ home_banner:
     # Social links
     links:
       - icon: github # can also be "fa-brands fa-github"
-        url:
-      - icon: twitter
-        url:
+        url: https://github.com/stepbystepcode
       - icon: email
-        url: you@example.com
-      - icon: telegram
-        url:
-      - icon: /images/custom-icon.svg
-        url:
+        url: stepbystepcode@hotmail.com
     # Social links with QRcode drawers
     qrs:
       - icon: weixin
@@ -306,7 +300,7 @@ articles:
     min2read: true # Whether to display reading time
   # Author label
   author_label: 
-    enable: true # Whether to enable
+    enable: false # Whether to enable
     auto: false # Whether to automatically add author label, e.g. Lv1, Lv2, Lv3...
     list: []
   # Code block settings
@@ -363,7 +357,7 @@ comment:
   config:
     # Waline comment system. See https://waline.js.org/
     waline:
-      serverUrl: https://example.example.com # Waline server URL. e.g. https://example.example.com
+      serverUrl: # Waline server URL
       lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
       emoji: [] # Waline emojis, see https://waline.js.org/guide/features/emoji.html
       recaptchaV3Key: # Google reCAPTCHA v3 key. See https://waline.js.org/reference/client/props.html#recaptchav3key

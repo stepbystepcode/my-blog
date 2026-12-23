@@ -3,6 +3,10 @@ layout: posts
 title: Mac-starter
 date: 2024-09-20 21:17:55
 tags:
+  - mac
+  - 开发环境
+categories:
+  - 开发环境
 ---
 
 浅浅记录一下装机日志

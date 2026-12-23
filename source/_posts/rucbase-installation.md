@@ -1,7 +1,11 @@
 ---
 title: RucBase 数据库实验环境安装
 date: 2024-10-27 09:10:09
-tags: Database
+tags:
+  - Database
+  - RucBase
+categories:
+  - 数据库
 ---
 
 # RucBase 数据库实验环境安装

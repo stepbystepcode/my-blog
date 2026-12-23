@@ -1,12 +1,20 @@
 ---
 title: MiCode Note Android Studio 环境搭建
 date: 2025-03-17 09:10:09
-tags: Android
+tags:
+  - Android
+  - Android Studio
+categories:
+  - Android
+excerpt: Android Studio 下载安装与 MiCode Note 项目配置。官方下载：[Android Studio官网下载](https://developer.android.com/studio)
 ---
 
 # Android Studio 下载安装
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113375174459879&bvid=BVBV1YLXMYJEiJ&cid=26479496308&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113375174459879&bvid=BV1YLXMYJEiJ&cid=26479496308&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
 [Android Studio官网下载](https://developer.android.com/studio)
+
 配置网络环境
 
 # 下载Notes源代码
