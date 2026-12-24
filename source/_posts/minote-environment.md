@@ -6,7 +6,8 @@ tags:
   - Android Studio
 categories:
   - Android
-excerpt: Android Studio 下载安装与 MiCode Note 项目配置。官方下载：[Android Studio官网下载](https://developer.android.com/studio)
+excerpt: "让小米便签这个经典老项目在现代 Android Studio 里重新跑起来：从依赖冲突、过时 API 报错到模拟器点亮，踩过的坑全按顺序记下来了。"
+description: "让小米便签这个经典老项目在现代 Android Studio 里重新跑起来：从依赖冲突、过时 API 报错到模拟器点亮，踩过的坑全按顺序记下来了。"
 ---
 
 # Android Studio 下载安装

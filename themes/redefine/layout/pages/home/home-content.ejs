@@ -42,11 +42,13 @@
                         <% if (post.excerpt && post.excerpt == "false") { %>
                         <% } else if (post.excerpt && post.excerpt !== "false") { %>
                             <%- render(post.excerpt, "markdown") %>
+                        <% } else if (post.description) { %>
+                            <p><%= post.description %></p>
                         <% } else { %>
                             <%
                                 const excerptLength = theme.home.excerpt_length || 200;
                             %>
-                            <%- truncate(strip_html(post.content), {length: excerptLength}) %>
+                            <p><%= clean_excerpt(post.content, excerptLength) %></p>
                         <% } %>
                     </div>
 

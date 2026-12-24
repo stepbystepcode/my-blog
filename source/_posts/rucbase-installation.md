@@ -6,6 +6,8 @@ tags:
   - RucBase
 categories:
   - 数据库
+excerpt: "做数据库实验最怕代码还没写一行，先被环境折磨半天。从 QEMU 装 Ubuntu 到 Docker 容器和 VS Code 免密直连，附视频带你一次跑通 RucBase。"
+description: "做数据库实验最怕代码还没写一行，先被环境折磨半天。从 QEMU 装 Ubuntu 到 Docker 容器和 VS Code 免密直连，附视频带你一次跑通 RucBase。"
 ---
 
 # RucBase 数据库实验环境安装
