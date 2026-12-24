@@ -103,7 +103,7 @@
     <% if (openGraphEnabled) { %>
         <% 
         let ogImage = page.og_image || openGraphConfig?.image;
-        let ogDescription = page.og_description || openGraphConfig?.description || page.description || config.description;
+        let ogDescription = page.og_description || page.description || openGraphConfig?.description || config.description;
         let author = page.author || config.author || 'Gene Li';
         const siteBase = String(config.url || '').replace(/\/$/, '') + '/';
         const canonicalPath = String(page.canonical_path || page.path || '').replace(/index\.html$/i, '');

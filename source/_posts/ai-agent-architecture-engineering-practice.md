@@ -7,6 +7,8 @@ tags:
   - 工程实践
 categories:
   - AI
+excerpt: 梳理 Agent 的控制流、上下文、工具、记忆、评测与安全等工程要点。
+description: 梳理 Agent 的控制流、上下文、工具、记忆、评测与安全等工程要点。
 ---
 ## Article
 

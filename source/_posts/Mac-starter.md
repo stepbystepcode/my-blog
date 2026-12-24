@@ -7,6 +7,8 @@ tags:
   - 开发环境
 categories:
   - 开发环境
+excerpt: 记录新 Mac 的装机过程，覆盖 Homebrew、开发工具、常用软件和运行环境配置。
+description: 记录新 Mac 的装机过程，覆盖 Homebrew、开发工具、常用软件和运行环境配置。
 ---
 
 浅浅记录一下装机日志

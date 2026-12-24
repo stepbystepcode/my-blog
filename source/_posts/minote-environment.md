@@ -6,7 +6,8 @@ tags:
   - Android Studio
 categories:
   - Android
-excerpt: Android Studio 下载安装与 MiCode Note 项目配置。官方下载：[Android Studio官网下载](https://developer.android.com/studio)
+excerpt: 介绍如何安装 Android Studio，并把 MiCode Note 项目配置到可运行状态。
+description: 介绍如何安装 Android Studio，并把 MiCode Note 项目配置到可运行状态。
 ---
 
 # Android Studio 下载安装

@@ -6,6 +6,8 @@ tags:
   - RucBase
 categories:
   - 数据库
+excerpt: 记录用 QEMU、Ubuntu 和 Docker 搭建 RucBase 数据库实验环境的步骤。
+description: 记录用 QEMU、Ubuntu 和 Docker 搭建 RucBase 数据库实验环境的步骤。
 ---
 
 # RucBase 数据库实验环境安装
