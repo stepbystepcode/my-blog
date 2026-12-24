@@ -6,8 +6,8 @@ tags:
   - 学习
 categories:
   - 学习
-excerpt: 记录通过 csdiy.wiki 开始学习哈佛 CS50，并决定系统学习名校课程的起点。
-description: 记录通过 csdiy.wiki 开始学习哈佛 CS50，并决定系统学习名校课程的起点。
+excerpt: "收藏夹里躺了很久的 csdiy.wiki，终于在某天被焦虑和野心一起推着打开了。从哈佛 CS50 开始，记下认真自学计算机的起点。"
+description: "收藏夹里躺了很久的 csdiy.wiki，终于在某天被焦虑和野心一起推着打开了。从哈佛 CS50 开始，记下认真自学计算机的起点。"
 ---
 我一直知道这个网站，csdiy.wiki，但是一直没有找时间深入学习。直到有一天，我突然觉得自己的知识储备太过薄弱，无法满足我对未来的渴望和挑战。于是，我决定认真对待这个网站，开始了深度学习之旅。
 ![website screenshot](image.webp)

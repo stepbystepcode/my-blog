@@ -7,8 +7,8 @@ tags:
   - 开发环境
 categories:
   - 开发环境
-excerpt: 记录新 Mac 的装机过程，覆盖 Homebrew、开发工具、常用软件和运行环境配置。
-description: 记录新 Mac 的装机过程，覆盖 Homebrew、开发工具、常用软件和运行环境配置。
+excerpt: "拿到一台全新 Mac，怎么用一份脚本快速装成顺手的生产力机器？从 Ghostty、LazyVim 到 Raycast、OrbStack，直接抄作业就行。"
+description: "拿到一台全新 Mac，怎么用一份脚本快速装成顺手的生产力机器？从 Ghostty、LazyVim 到 Raycast、OrbStack，直接抄作业就行。"
 ---
 
 浅浅记录一下装机日志

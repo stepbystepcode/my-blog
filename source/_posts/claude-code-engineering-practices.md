@@ -7,8 +7,8 @@ tags:
   - 工程实践
 categories:
   - AI
-excerpt: 拆解 Claude Code 的分层架构、上下文治理，以及 Skills、Hooks 和 CLAUDE.md 写法。
-description: 拆解 Claude Code 的分层架构、上下文治理，以及 Skills、Hooks 和 CLAUDE.md 写法。
+excerpt: "半年重度使用、两个账号每月氪金 40 刀换来的实战笔记：聊聊 Claude Code 背后的分层架构、上下文治理，以及 Skills 与 Hooks 的正确打开方式。"
+description: "半年重度使用、两个账号每月氪金 40 刀换来的实战笔记：聊聊 Claude Code 背后的分层架构、上下文治理，以及 Skills 与 Hooks 的正确打开方式。"
 ---
 今天这篇文章源于最近半年深度使用 Claude Code、两个账号每月 40 刀氪金换来的一些踩坑经验，希望能给大伙一些输入。
 

@@ -7,8 +7,8 @@ tags:
   - AI Agent
 categories:
   - AI
-excerpt: 整理 Anthropic 内部使用 Claude Code Skills 的分类、写法和团队分享经验。
-description: 整理 Anthropic 内部使用 Claude Code Skills 的分类、写法和团队分享经验。
+excerpt: "Anthropic 内部已经跑着几百个 Claude Code Skills——这篇把官方团队的一手实战拆开了讲：该做什么、怎么写、又如何在团队里推起来。"
+description: "Anthropic 内部已经跑着几百个 Claude Code Skills——这篇把官方团队的一手实战拆开了讲：该做什么、怎么写、又如何在团队里推起来。"
 ---
 
 > 导读 本文作者 Thariq Shihipar是 Anthropic 的 Claude Code 团队工程师，也是 Skills 功能的核心推动者之一。在加入 Anthropic 之前，他在 MIT Media Lab 读研期间联合创建了开源学术发布平台 PubPub，后来参加了 Y Combinator（W20 批次）。他在 X 上经常分享 Claude Code 的一手使用经验和新功能动态。 这篇文章的价值在于：它是来自 Anthropic 内部团队的实战总结。Anthropic 内部活跃使用的 Skills 已经有几百个，文中的分类体系和编写技巧都是从这些真实的内部实践中提炼出来的。如果你已经在用 Claude Code 但还没认真做过 Skills，这篇文章能帮你建立一个系统化的思路：做什么类型的 Skills、怎么写、怎么在团队里推广。
